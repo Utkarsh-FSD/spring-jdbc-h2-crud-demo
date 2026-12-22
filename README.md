@@ -31,6 +31,8 @@ spring_jdbcday2/
         └── resources/
             ├── application.properties        # H2 datasource & SQL init config
             └── schema.sql                    # Automatic table creation script
-
-
+            
+## How to Run
+1. **Clone the repository:**
+   ```bash
 git clone [https://github.com/Utkarsh-FSD/spring-jdbc-h2-crud-demo.git](https://github.com/Utkarsh-FSD/spring-jdbc-h2-crud-demo.git)            
