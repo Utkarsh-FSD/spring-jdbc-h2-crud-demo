@@ -16,12 +16,12 @@ A lightweight Java 17 console application demonstrating **Spring JDBC** (`JdbcTe
 - **Database:** H2 (In-Memory)
 - **Build Tool:** Maven
 - **IDE:** Eclipse IDE
-- 
+  
 ## How to Run
 1. **Clone the repository:**
    ```bash
-git clone [https://github.com/Utkarsh-FSD/spring-jdbc-h2-crud-demo.git](https://github.com/Utkarsh-FSD/spring-jdbc-h2-crud-demo.git)
-
+   git clone [https://github.com/Utkarsh-FSD/spring-jdbc-h2-crud-demo.git](https://github.com/Utkarsh-FSD/spring-jdbc-h2-crud-demo.git)
+   
 ## Project Structure
 ```text
 spring_jdbcday2/
